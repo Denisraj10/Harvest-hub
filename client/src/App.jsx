@@ -17,8 +17,8 @@ function App() {
         </div>
         <div>
           <h1>Get started</h1>
-            <h1 class=" bg-cyan-300 p-3 text-3xl  rounded-2xl font-bold underline">
-    VIJAYALAKSHMIIII
+            <h1 class=" bg-cyan-300 p-3 text-3xl shadow-2xl  rounded-2xl font-bold underline">
+    VIJAYALAKSHMII TVM  
   </h1>
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
